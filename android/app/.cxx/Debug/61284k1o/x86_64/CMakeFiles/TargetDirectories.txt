@@ -1,0 +1,2 @@
+C:/Users/AAYUSHI/Desktop/codecanyon-demandium-service-man-app/Service man app/android/app/.cxx/Debug/61284k1o/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/AAYUSHI/Desktop/codecanyon-demandium-service-man-app/Service man app/android/app/.cxx/Debug/61284k1o/x86_64/CMakeFiles/rebuild_cache.dir
